@@ -10,6 +10,6 @@ permissions:
   packages: write
 
 jobs:
-  chamar-workflow-padrao:
+  build-image:
     uses: lcbm-containers/.workflows/.github/workflows/build-image.yml@main
     secrets: inherit
