@@ -1,0 +1,11 @@
+name: Build AWS Image
+
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  chamar-workflow-padrao:
+    uses: lcbm-containers/.workflows/workflows/build-image.yml@main    
+    secrets: inherit
