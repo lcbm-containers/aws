@@ -7,5 +7,5 @@ on:
 
 jobs:
   chamar-workflow-padrao:
-    uses: lcbm-containers/.workflows/workflows/build-image.yml@main    
+    uses: lcbm-containers/.workflows/.github/workflows/build-image.yml@main
     secrets: inherit
